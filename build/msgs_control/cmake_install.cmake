@@ -1,4 +1,4 @@
-# Install script for directory: /home/n4tion/master/sistemas-control/ros2_ws/src/src/msgs_control
+# Install script for directory: /home/n4tion/master/sistemas-control/ros2_ws/src/msgs_control
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -355,7 +355,7 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/msgs_control/srv" TYPE FILE FILES "/home/n4tion/master/sistemas-control/ros2_ws/src/src/msgs_control/srv/SimPID.srv")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/msgs_control/srv" TYPE FILE FILES "/home/n4tion/master/sistemas-control/ros2_ws/src/msgs_control/srv/SimPID.srv")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
@@ -670,7 +670,7 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/msgs_control" TYPE FILE FILES "/home/n4tion/master/sistemas-control/ros2_ws/src/src/msgs_control/package.xml")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/msgs_control" TYPE FILE FILES "/home/n4tion/master/sistemas-control/ros2_ws/src/msgs_control/package.xml")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)

@@ -36,10 +36,10 @@ class Genetico(Node):
         rclpy.spin_until_future_complete(self, future)
         response = future.result()
 
-        overshoot = abs(response.overshoot)
-        d = abs(response.d)
-        Ess = abs(response.ess)
-        Ts = abs(response.ts)
+        overshoot = response.overshoot
+        d = response.d
+        Ess = response.ess
+        Ts = response.ts
 
         Fitness = (
             self.w[0] * Ts +
@@ -178,11 +178,11 @@ class dibujacontrol:
 def main(args=None):
     rclpy.init(args=args)
 
-    population_size = 100
+    population_size = 200
     chromosome_length = 3
-    generations = 200
-    mutation_rate = 0.1
-    crossover_rate = 0.6
+    generations = 300
+    mutation_rate = 0.5
+    crossover_rate = 0.7
 
     gen = Genetico()
     try:

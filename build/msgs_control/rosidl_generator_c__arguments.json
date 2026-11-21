@@ -6,7 +6,7 @@
     "/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/rosidl_adapter/msgs_control:srv/SimPID.idl"
   ],
   "ros_interface_files": [
-    "/home/n4tion/master/sistemas-control/ros2_ws/src/src/msgs_control/srv/SimPID.srv"
+    "/home/n4tion/master/sistemas-control/ros2_ws/src/msgs_control/srv/SimPID.srv"
   ],
   "ros_interface_dependencies": [
     "service_msgs:/opt/ros/lyrical/share/service_msgs/msg/ServiceEventInfo.idl",

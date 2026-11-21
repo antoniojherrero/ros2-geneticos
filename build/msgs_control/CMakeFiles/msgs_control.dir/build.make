@@ -53,7 +53,7 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/n4tion/master/sistemas-control/ros2_ws/src/src/msgs_control
+CMAKE_SOURCE_DIR = /home/n4tion/master/sistemas-control/ros2_ws/src/msgs_control
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control
@@ -66,7 +66,7 @@ include CMakeFiles/msgs_control.dir/compiler_depend.make
 # Include the progress variables for this target.
 include CMakeFiles/msgs_control.dir/progress.make
 
-CMakeFiles/msgs_control: /home/n4tion/master/sistemas-control/ros2_ws/src/src/msgs_control/srv/SimPID.srv
+CMakeFiles/msgs_control: /home/n4tion/master/sistemas-control/ros2_ws/src/msgs_control/srv/SimPID.srv
 CMakeFiles/msgs_control: /opt/ros/lyrical/share/service_msgs/msg/ServiceEventInfo.idl
 
 CMakeFiles/msgs_control.dir/codegen:
@@ -85,6 +85,6 @@ CMakeFiles/msgs_control.dir/clean:
 .PHONY : CMakeFiles/msgs_control.dir/clean
 
 CMakeFiles/msgs_control.dir/depend:
-	cd /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/n4tion/master/sistemas-control/ros2_ws/src/src/msgs_control /home/n4tion/master/sistemas-control/ros2_ws/src/src/msgs_control /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/CMakeFiles/msgs_control.dir/DependInfo.cmake "--color=$(COLOR)" msgs_control
+	cd /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/n4tion/master/sistemas-control/ros2_ws/src/msgs_control /home/n4tion/master/sistemas-control/ros2_ws/src/msgs_control /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/CMakeFiles/msgs_control.dir/DependInfo.cmake "--color=$(COLOR)" msgs_control
 .PHONY : CMakeFiles/msgs_control.dir/depend
 

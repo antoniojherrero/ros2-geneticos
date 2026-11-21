@@ -57,7 +57,7 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/n4tion/master/sistemas-control/ros2_ws/src/src/msgs_control
+CMAKE_SOURCE_DIR = /home/n4tion/master/sistemas-control/ros2_ws/src/msgs_control
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control
