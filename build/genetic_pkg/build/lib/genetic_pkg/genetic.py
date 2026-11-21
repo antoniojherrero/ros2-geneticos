@@ -10,6 +10,9 @@ from msgs_control.srv import SimPID
 from sim_pkg.utils.Controller import Controller
 from sim_pkg.utils.Performance import Performance
 
+from std_msgs.msg import Float32
+from geometry_msgs.msg import Vector3
+
 # Algoritmo genetico integrado como nodo de ROS 2
 class Genetico(Node):
 
@@ -19,6 +22,9 @@ class Genetico(Node):
         self.cli = self.create_client(SimPID, '/serv/sim_pid')
         while not self.cli.wait_for_service(timeout_sec=1.0):
             self.get_logger().info('Esperando al servicio /serv/sim_pid...')
+
+        self.fitness_pub = self.create_publisher(Float32, '/genetic/best_fitness', 10)
+        self.gains_pub = self.create_publisher(Vector3, '/genetic/best_gains', 10)
 
         # Fitness
         self.Fitness = 0
@@ -36,10 +42,10 @@ class Genetico(Node):
         rclpy.spin_until_future_complete(self, future)
         response = future.result()
 
-        overshoot = response.overshoot
-        d = response.d
-        Ess = response.ess
-        Ts = response.ts
+        overshoot = abs(response.overshoot)
+        d = abs(response.d)
+        Ess = abs(response.ess)
+        Ts = abs(response.ts)
 
         Fitness = (
             self.w[0] * Ts +
@@ -104,6 +110,15 @@ class Genetico(Node):
             evaluated_population = [(chromosome, self.evaluate(chromosome)) for chromosome in population]
 
             best_gen = min(evaluated_population, key=lambda x: x[1])
+            msg_fitness = Float32()
+            msg_fitness.data = float(best_gen[1])
+            self.fitness_pub.publish(msg_fitness)
+            
+            msg_gains = Vector3()
+            msg_gains.x = float(best_gen[0][0])
+            msg_gains.y = float(best_gen[0][1])
+            msg_gains.z = float(best_gen[0][2])
+            self.gains_pub.publish(msg_gains)
             self.get_logger().info(
                 f'Generacion {generation + 1}/{generations} | '
                 f'Fitness: {best_gen[1]:.4f} | '
@@ -178,11 +193,11 @@ class dibujacontrol:
 def main(args=None):
     rclpy.init(args=args)
 
-    population_size = 200
+    population_size = 100
     chromosome_length = 3
-    generations = 300
-    mutation_rate = 0.5
-    crossover_rate = 0.7
+    generations = 200
+    mutation_rate = 0.1
+    crossover_rate = 0.6
 
     gen = Genetico()
     try:

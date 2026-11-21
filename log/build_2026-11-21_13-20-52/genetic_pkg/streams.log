@@ -1,0 +1,37 @@
+[1.454s] Invoking command in '/home/n4tion/master/sistemas-control/ros2_ws/src/genetic_pkg': AMENT_PREFIX_PATH=/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/genetic_pkg build --build-base /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build install --record /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/install.log --install-scripts $base/lib/genetic_pkg --single-version-externally-managed install_data
+[1.760s] /usr/lib/python3/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[1.760s]   warnings.warn(msg)
+[2.039s] running egg_info
+[2.079s] creating ../../build/genetic_pkg/genetic_pkg.egg-info
+[2.080s] writing ../../build/genetic_pkg/genetic_pkg.egg-info/PKG-INFO
+[2.081s] writing dependency_links to ../../build/genetic_pkg/genetic_pkg.egg-info/dependency_links.txt
+[2.081s] writing entry points to ../../build/genetic_pkg/genetic_pkg.egg-info/entry_points.txt
+[2.081s] writing requirements to ../../build/genetic_pkg/genetic_pkg.egg-info/requires.txt
+[2.081s] writing top-level names to ../../build/genetic_pkg/genetic_pkg.egg-info/top_level.txt
+[2.081s] writing manifest file '../../build/genetic_pkg/genetic_pkg.egg-info/SOURCES.txt'
+[2.167s] reading manifest file '../../build/genetic_pkg/genetic_pkg.egg-info/SOURCES.txt'
+[2.167s] adding license file 'LICENSE'
+[2.168s] writing manifest file '../../build/genetic_pkg/genetic_pkg.egg-info/SOURCES.txt'
+[2.169s] running build
+[2.169s] running build_py
+[2.169s] creating /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build/lib/genetic_pkg
+[2.169s] copying genetic_pkg/genetic.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build/lib/genetic_pkg
+[2.169s] copying genetic_pkg/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build/lib/genetic_pkg
+[2.170s] running install
+[2.176s] running install_lib
+[2.219s] creating /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg
+[2.219s] copying /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build/lib/genetic_pkg/genetic.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg
+[2.220s] copying /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build/lib/genetic_pkg/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg
+[2.220s] byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg/genetic.py to genetic.cpython-314.pyc
+[2.224s] byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg/__init__.py to __init__.cpython-314.pyc
+[2.225s] running install_data
+[2.225s] creating /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/share/ament_index/resource_index/packages
+[2.225s] copying resource/genetic_pkg -> /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/share/ament_index/resource_index/packages
+[2.226s] copying package.xml -> /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/share/genetic_pkg
+[2.226s] copying launch/genetic.launch.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/share/genetic_pkg
+[2.226s] running install_egg_info
+[2.268s] Copying ../../build/genetic_pkg/genetic_pkg.egg-info to /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg-0.0.0-py3.14.egg-info
+[2.269s] running install_scripts
+[2.487s] Installing genetic_node script to /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/genetic_pkg
+[2.488s] writing list of installed files to '/home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/install.log'
+[2.541s] Invoked command in '/home/n4tion/master/sistemas-control/ros2_ws/src/genetic_pkg' returned '0': AMENT_PREFIX_PATH=/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/genetic_pkg build --build-base /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build install --record /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/install.log --install-scripts $base/lib/genetic_pkg --single-version-externally-managed install_data

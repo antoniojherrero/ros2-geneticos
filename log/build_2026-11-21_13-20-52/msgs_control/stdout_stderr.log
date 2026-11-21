@@ -1,3 +1,12 @@
+[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+[0m
 -- The C compiler identification is GNU 15.2.0
 -- The CXX compiler identification is GNU 15.2.0
 -- Detecting C compiler ABI info
@@ -23,42 +32,42 @@
 -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
 -- Added test 'lint_cmake' to check CMake code style
 -- Added test 'xmllint' to check XML markup files
--- Configuring done (4.7s)
+-- Configuring done (4.6s)
 -- Generating done (0.1s)
 -- Build files have been written to: /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control
 [  2%] [1m[34mGenerating type hashes for ROS interfaces[0m
 [  5%] [1m[34mGenerating Rust code for ROS interfaces[0m
+[  5%] Built target msgs_control__rs
 [  5%] Built target msgs_control__rosidl_generator_type_description
 [  8%] [1m[34mGenerating C code for ROS interfaces[0m
 [ 11%] [1m[34mGenerating C++ code for ROS interfaces[0m
-[ 11%] Built target msgs_control__rs
 [ 11%] Built target msgs_control__cpp
-[ 14%] [32mBuilding C object CMakeFiles/msgs_control__rosidl_generator_c.dir/rosidl_generator_c/msgs_control/srv/detail/sim_pid__description.c.o[0m
-[ 20%] [32mBuilding C object CMakeFiles/msgs_control__rosidl_generator_c.dir/rosidl_generator_c/msgs_control/srv/detail/sim_pid__type_support.c.o[0m
+[ 14%] [32mBuilding C object CMakeFiles/msgs_control__rosidl_generator_c.dir/rosidl_generator_c/msgs_control/srv/detail/sim_pid__type_support.c.o[0m
 [ 20%] [32mBuilding C object CMakeFiles/msgs_control__rosidl_generator_c.dir/rosidl_generator_c/msgs_control/srv/detail/sim_pid__functions.c.o[0m
+[ 20%] [32mBuilding C object CMakeFiles/msgs_control__rosidl_generator_c.dir/rosidl_generator_c/msgs_control/srv/detail/sim_pid__description.c.o[0m
 [ 22%] [1m[32mLinking C shared library libmsgs_control__rosidl_generator_c.so[0m
 [ 22%] Built target msgs_control__rosidl_generator_c
-[ 25%] [1m[34mGenerating C type support dispatch for ROS interfaces[0m
-[ 28%] [1m[34mGenerating C introspection for ROS interfaces[0m
-[ 31%] [1m[34mGenerating C++ introspection for ROS interfaces[0m
-[ 34%] [1m[34mGenerating C type support for eProsima Fast-RTPS[0m
+[ 31%] [1m[34mGenerating C type support for eProsima Fast-RTPS[0m
+[ 31%] [1m[34mGenerating C type support dispatch for ROS interfaces[0m
+[ 31%] [1m[34mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 34%] [1m[34mGenerating C introspection for ROS interfaces[0m
 [ 37%] [32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/msgs_control/srv/sim_pid__type_support.cpp.o[0m
-[ 40%] [1m[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_c.so[0m
-[ 42%] [32mBuilding C object CMakeFiles/msgs_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msgs_control/srv/detail/sim_pid__type_support.c.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msgs_control/srv/sim_pid__type_support.cpp.o[0m
+[ 42%] [1m[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_c.so[0m
 [ 42%] Built target msgs_control__rosidl_typesupport_c
-[ 45%] [32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msgs_control/srv/detail/sim_pid__type_support.cpp.o[0m
+[ 45%] [32mBuilding C object CMakeFiles/msgs_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msgs_control/srv/detail/sim_pid__type_support.c.o[0m
 [ 48%] [1m[32mLinking C shared library libmsgs_control__rosidl_typesupport_introspection_c.so[0m
-[ 48%] Built target msgs_control__rosidl_typesupport_introspection_c
-[ 51%] [1m[34mGenerating C++ type support dispatch for ROS interfaces[0m
-[ 54%] [32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msgs_control/srv/detail/sim_pid__type_support_c.cpp.o[0m
-[ 57%] [32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msgs_control/srv/sim_pid__type_support.cpp.o[0m
-[ 60%] [1m[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_introspection_cpp.so[0m
-[ 60%] Built target msgs_control__rosidl_typesupport_introspection_cpp
+[ 51%] [32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msgs_control/srv/detail/sim_pid__type_support_c.cpp.o[0m
+[ 51%] Built target msgs_control__rosidl_typesupport_introspection_c
+[ 54%] [1m[34mGenerating C++ introspection for ROS interfaces[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msgs_control/srv/detail/sim_pid__type_support.cpp.o[0m
+[ 60%] [1m[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_cpp.so[0m
+[ 60%] Built target msgs_control__rosidl_typesupport_cpp
 [ 62%] [1m[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_fastrtps_c.so[0m
-[ 65%] [1m[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_cpp.so[0m
-[ 65%] Built target msgs_control__rosidl_typesupport_fastrtps_c
-[ 68%] [1m[34mGenerating C++ type support for eProsima Fast-RTPS[0m
-[ 68%] Built target msgs_control__rosidl_typesupport_cpp
+[ 62%] Built target msgs_control__rosidl_typesupport_fastrtps_c
+[ 65%] [1m[34mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 68%] [1m[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_introspection_cpp.so[0m
+[ 68%] Built target msgs_control__rosidl_typesupport_introspection_cpp
 [ 71%] [32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msgs_control/srv/detail/dds_fastrtps/sim_pid__type_support.cpp.o[0m
 [ 74%] [1m[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_fastrtps_cpp.so[0m
 [ 74%] Built target msgs_control__rosidl_typesupport_fastrtps_cpp
@@ -69,21 +78,21 @@
 [ 80%] Built target ament_cmake_python_sync_msgs_control
 [ 82%] [1m[32mLinking C shared library libmsgs_control__rosidl_generator_py.so[0m
 [ 82%] Built target msgs_control__rosidl_generator_py
-[ 91%] [32mBuilding C object CMakeFiles/msgs_control_s__rosidl_typesupport_c.dir/rosidl_generator_py/msgs_control/_msgs_control_s.ep.rosidl_typesupport_c.c.o[0m
+[ 85%] [32mBuilding C object CMakeFiles/msgs_control_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/msgs_control/_msgs_control_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 88%] [32mBuilding C object CMakeFiles/msgs_control_s__rosidl_typesupport_c.dir/rosidl_generator_py/msgs_control/_msgs_control_s.ep.rosidl_typesupport_c.c.o[0m
 [ 91%] [32mBuilding C object CMakeFiles/msgs_control_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/msgs_control/_msgs_control_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
-[ 91%] [32mBuilding C object CMakeFiles/msgs_control_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/msgs_control/_msgs_control_s.ep.rosidl_typesupport_introspection_c.c.o[0m
-[ 94%] [1m[32mLinking C shared module rosidl_generator_py/msgs_control/msgs_control_s__rosidl_typesupport_introspection_c.so[0m
-[ 97%] [1m[32mLinking C shared module rosidl_generator_py/msgs_control/msgs_control_s__rosidl_typesupport_c.so[0m
-[100%] [1m[32mLinking C shared module rosidl_generator_py/msgs_control/msgs_control_s__rosidl_typesupport_fastrtps_c.so[0m
-[100%] Built target msgs_control_s__rosidl_typesupport_introspection_c
-[100%] Built target msgs_control_s__rosidl_typesupport_c
-[100%] Built target msgs_control_s__rosidl_typesupport_fastrtps_c
 running egg_info
+[ 94%] [1m[32mLinking C shared module rosidl_generator_py/msgs_control/msgs_control_s__rosidl_typesupport_c.so[0m
+[ 97%] [1m[32mLinking C shared module rosidl_generator_py/msgs_control/msgs_control_s__rosidl_typesupport_introspection_c.so[0m
 creating msgs_control.egg-info
 writing msgs_control.egg-info/PKG-INFO
 writing dependency_links to msgs_control.egg-info/dependency_links.txt
 writing top-level names to msgs_control.egg-info/top_level.txt
 writing manifest file 'msgs_control.egg-info/SOURCES.txt'
+[100%] [1m[32mLinking C shared module rosidl_generator_py/msgs_control/msgs_control_s__rosidl_typesupport_fastrtps_c.so[0m
+[100%] Built target msgs_control_s__rosidl_typesupport_c
+[100%] Built target msgs_control_s__rosidl_typesupport_introspection_c
+[100%] Built target msgs_control_s__rosidl_typesupport_fastrtps_c
 reading manifest file 'msgs_control.egg-info/SOURCES.txt'
 writing manifest file 'msgs_control.egg-info/SOURCES.txt'
 [100%] Built target ament_cmake_python_build_msgs_control_egg

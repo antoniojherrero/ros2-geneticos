@@ -1,0 +1,505 @@
+[0.000000] (-) TimerEvent: {}
+[0.000730] (msgs_control) JobQueued: {'identifier': 'msgs_control', 'dependencies': OrderedDict()}
+[0.000820] (sim_pkg) JobQueued: {'identifier': 'sim_pkg', 'dependencies': OrderedDict()}
+[0.000913] (genetic_pkg) JobQueued: {'identifier': 'genetic_pkg', 'dependencies': OrderedDict({'msgs_control': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control', 'sim_pkg': '/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg'})}
+[0.000990] (msgs_control) JobStarted: {'identifier': 'msgs_control'}
+[0.009897] (sim_pkg) JobStarted: {'identifier': 'sim_pkg'}
+[0.020158] (msgs_control) JobProgress: {'identifier': 'msgs_control', 'progress': 'cmake'}
+[0.021241] (msgs_control) Command: {'cmd': ['/usr/bin/cmake', '/home/n4tion/master/sistemas-control/ros2_ws/src/msgs_control', '-DCMAKE_INSTALL_PREFIX=/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control'], 'cwd': '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'n4tion', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/n4tion', 'OLDPWD': '/home/n4tion/master/sistemas-control', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2930', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2965', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=3a2cb8ef3e4b54f20d562c506afa0821', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install:/home/n4tion/master/sistemas-control/sim_pkg/install:/home/n4tion/master/sistemas-control/msgs_control/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'n4tion', 'MANAGERPIDFDID': '809', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'n4tion', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': 'b6601e06ccff4b56b9d36ad766109d74', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': '51d07c4fa13b849cec39d0ed6afa04ab', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'es_ES.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.A1GIY3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=3a2cb8ef3e4b54f20d562c506afa0821', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical'}), 'shell': False}
+[0.041360] (msgs_control) StderrLine: {'line': b'\x1b[0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):\n'}
+[0.041675] (msgs_control) StderrLine: {'line': b'  Compatibility with CMake < 3.10 will be removed from a future version of\n'}
+[0.041846] (msgs_control) StderrLine: {'line': b'  CMake.\n'}
+[0.041981] (msgs_control) StderrLine: {'line': b'\n'}
+[0.042103] (msgs_control) StderrLine: {'line': b'  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax\n'}
+[0.042665] (msgs_control) StderrLine: {'line': b'  to tell CMake that the project requires at least <min> but has been updated\n'}
+[0.042815] (msgs_control) StderrLine: {'line': b'  to work with policies introduced by <max> or earlier.\n'}
+[0.042942] (msgs_control) StderrLine: {'line': b'\n'}
+[0.043064] (msgs_control) StderrLine: {'line': b'\x1b[0m\n'}
+[0.099499] (-) TimerEvent: {}
+[0.125817] (msgs_control) StdoutLine: {'line': b'-- The C compiler identification is GNU 15.2.0\n'}
+[0.199614] (-) TimerEvent: {}
+[0.251427] (msgs_control) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 15.2.0\n'}
+[0.263808] (msgs_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299712] (-) TimerEvent: {}
+[0.383737] (msgs_control) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.399812] (-) TimerEvent: {}
+[0.416780] (msgs_control) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.417465] (msgs_control) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.418549] (msgs_control) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.442764] (msgs_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.499923] (-) TimerEvent: {}
+[0.588161] (msgs_control) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.600018] (-) TimerEvent: {}
+[0.617569] (msgs_control) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.618385] (msgs_control) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.619305] (msgs_control) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.634385] (msgs_control) StdoutLine: {'line': b'-- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)\n'}
+[0.700121] (-) TimerEvent: {}
+[0.800449] (-) TimerEvent: {}
+[0.900777] (-) TimerEvent: {}
+[1.001102] (-) TimerEvent: {}
+[1.101384] (-) TimerEvent: {}
+[1.201680] (-) TimerEvent: {}
+[1.301963] (-) TimerEvent: {}
+[1.316033] (msgs_control) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.20.6 (/opt/ros/lyrical/share/ament_lint_auto/cmake)\n'}
+[1.402080] (-) TimerEvent: {}
+[1.495170] (msgs_control) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.8.1 (/opt/ros/lyrical/share/rosidl_default_generators/cmake)\n'}
+[1.502176] (-) TimerEvent: {}
+[1.503393] (msgs_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.571982] (msgs_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.602377] (-) TimerEvent: {}
+[1.642547] (msgs_control) StdoutLine: {'line': b'-- Found rosidl_adapter: 5.2.1 (/opt/ros/lyrical/share/rosidl_adapter/cmake)\n'}
+[1.698943] (sim_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/sim_pkg', 'build', '--build-base', '/home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build', 'install', '--record', '/home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/install.log', '--install-scripts', '$base/lib/sim_pkg', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/n4tion/master/sistemas-control/ros2_ws/src/sim_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'n4tion', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/n4tion', 'OLDPWD': '/home/n4tion/master/sistemas-control', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2930', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2965', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=3a2cb8ef3e4b54f20d562c506afa0821', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install:/home/n4tion/master/sistemas-control/sim_pkg/install:/home/n4tion/master/sistemas-control/msgs_control/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'n4tion', 'MANAGERPIDFDID': '809', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'n4tion', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': 'b6601e06ccff4b56b9d36ad766109d74', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': '51d07c4fa13b849cec39d0ed6afa04ab', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'es_ES.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.A1GIY3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=3a2cb8ef3e4b54f20d562c506afa0821', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor'}), 'shell': False}
+[1.702479] (-) TimerEvent: {}
+[1.802777] (-) TimerEvent: {}
+[1.838589] (msgs_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter\n'}
+[1.902869] (-) TimerEvent: {}
+[2.003231] (-) TimerEvent: {}
+[2.003660] (sim_pkg) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'\n"}
+[2.003898] (sim_pkg) StderrLine: {'line': b'  warnings.warn(msg)\n'}
+[2.103323] (-) TimerEvent: {}
+[2.203616] (-) TimerEvent: {}
+[2.289333] (sim_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[2.303711] (-) TimerEvent: {}
+[2.333104] (sim_pkg) StdoutLine: {'line': b'creating ../../build/sim_pkg/sim_pkg.egg-info\n'}
+[2.333533] (sim_pkg) StdoutLine: {'line': b'writing ../../build/sim_pkg/sim_pkg.egg-info/PKG-INFO\n'}
+[2.334407] (sim_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/sim_pkg/sim_pkg.egg-info/dependency_links.txt\n'}
+[2.336675] (sim_pkg) StdoutLine: {'line': b'writing entry points to ../../build/sim_pkg/sim_pkg.egg-info/entry_points.txt\n'}
+[2.336897] (sim_pkg) StdoutLine: {'line': b'writing requirements to ../../build/sim_pkg/sim_pkg.egg-info/requires.txt\n'}
+[2.337049] (sim_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/sim_pkg/sim_pkg.egg-info/top_level.txt\n'}
+[2.337185] (sim_pkg) StdoutLine: {'line': b"writing manifest file '../../build/sim_pkg/sim_pkg.egg-info/SOURCES.txt'\n"}
+[2.403803] (-) TimerEvent: {}
+[2.450700] (sim_pkg) StdoutLine: {'line': b"reading manifest file '../../build/sim_pkg/sim_pkg.egg-info/SOURCES.txt'\n"}
+[2.452686] (sim_pkg) StdoutLine: {'line': b"writing manifest file '../../build/sim_pkg/sim_pkg.egg-info/SOURCES.txt'\n"}
+[2.453094] (sim_pkg) StdoutLine: {'line': b'running build\n'}
+[2.453265] (sim_pkg) StdoutLine: {'line': b'running build_py\n'}
+[2.453438] (sim_pkg) StdoutLine: {'line': b'creating /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg\n'}
+[2.454662] (sim_pkg) StdoutLine: {'line': b'copying sim_pkg/sim_manual.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg\n'}
+[2.454979] (sim_pkg) StdoutLine: {'line': b'copying sim_pkg/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg\n'}
+[2.455772] (sim_pkg) StdoutLine: {'line': b'copying sim_pkg/sim_node.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg\n'}
+[2.455972] (sim_pkg) StdoutLine: {'line': b'creating /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils\n'}
+[2.456150] (sim_pkg) StdoutLine: {'line': b'copying sim_pkg/utils/DC_motor_sim.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils\n'}
+[2.456317] (sim_pkg) StdoutLine: {'line': b'copying sim_pkg/utils/Controller.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils\n'}
+[2.456479] (sim_pkg) StdoutLine: {'line': b'copying sim_pkg/utils/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils\n'}
+[2.456653] (sim_pkg) StdoutLine: {'line': b'copying sim_pkg/utils/Performance.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils\n'}
+[2.456838] (sim_pkg) StdoutLine: {'line': b'running install\n'}
+[2.465068] (sim_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[2.503899] (-) TimerEvent: {}
+[2.511668] (sim_pkg) StdoutLine: {'line': b'creating /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg\n'}
+[2.511991] (sim_pkg) StdoutLine: {'line': b'copying /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/sim_manual.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg\n'}
+[2.512202] (sim_pkg) StdoutLine: {'line': b'copying /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg\n'}
+[2.512410] (sim_pkg) StdoutLine: {'line': b'creating /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils\n'}
+[2.512658] (sim_pkg) StdoutLine: {'line': b'copying /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils/DC_motor_sim.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils\n'}
+[2.512927] (sim_pkg) StdoutLine: {'line': b'copying /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils/Controller.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils\n'}
+[2.513169] (sim_pkg) StdoutLine: {'line': b'copying /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils\n'}
+[2.515629] (sim_pkg) StdoutLine: {'line': b'copying /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils/Performance.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils\n'}
+[2.515939] (sim_pkg) StdoutLine: {'line': b'copying /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/sim_node.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg\n'}
+[2.516100] (sim_pkg) StdoutLine: {'line': b'byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/sim_manual.py to sim_manual.cpython-314.pyc\n'}
+[2.516256] (sim_pkg) StdoutLine: {'line': b'byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/__init__.py to __init__.cpython-314.pyc\n'}
+[2.516483] (sim_pkg) StdoutLine: {'line': b'byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils/DC_motor_sim.py to DC_motor_sim.cpython-314.pyc\n'}
+[2.516663] (sim_pkg) StdoutLine: {'line': b'byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils/Controller.py to Controller.cpython-314.pyc\n'}
+[2.517356] (sim_pkg) StdoutLine: {'line': b'byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils/__init__.py to __init__.cpython-314.pyc\n'}
+[2.517677] (sim_pkg) StdoutLine: {'line': b'byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils/Performance.py to Performance.cpython-314.pyc\n'}
+[2.518722] (sim_pkg) StdoutLine: {'line': b'byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/sim_node.py to sim_node.cpython-314.pyc\n'}
+[2.519824] (sim_pkg) StdoutLine: {'line': b'running install_data\n'}
+[2.520108] (sim_pkg) StdoutLine: {'line': b'creating /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/share/ament_index/resource_index/packages\n'}
+[2.520367] (sim_pkg) StdoutLine: {'line': b'copying resource/sim_pkg -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/share/ament_index/resource_index/packages\n'}
+[2.520711] (sim_pkg) StdoutLine: {'line': b'copying package.xml -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/share/sim_pkg\n'}
+[2.520978] (sim_pkg) StdoutLine: {'line': b'copying launch/sim_srv.launch.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/share/sim_pkg\n'}
+[2.521185] (sim_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.595501] (sim_pkg) StdoutLine: {'line': b'Copying ../../build/sim_pkg/sim_pkg.egg-info to /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg-0.0.0-py3.14.egg-info\n'}
+[2.600628] (sim_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[2.604001] (-) TimerEvent: {}
+[2.704330] (-) TimerEvent: {}
+[2.804614] (-) TimerEvent: {}
+[2.835576] (sim_pkg) StdoutLine: {'line': b'Installing simulator script to /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/sim_pkg\n'}
+[2.836402] (sim_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/install.log'\n"}
+[2.897774] (sim_pkg) CommandEnded: {'returncode': 0}
+[2.904711] (-) TimerEvent: {}
+[2.924140] (sim_pkg) JobEnded: {'identifier': 'sim_pkg', 'rc': 0}
+[3.004814] (-) TimerEvent: {}
+[3.087952] (msgs_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.104932] (-) TimerEvent: {}
+[3.205234] (-) TimerEvent: {}
+[3.305487] (-) TimerEvent: {}
+[3.405838] (-) TimerEvent: {}
+[3.506149] (-) TimerEvent: {}
+[3.606477] (-) TimerEvent: {}
+[3.706762] (-) TimerEvent: {}
+[3.807070] (-) TimerEvent: {}
+[3.846866] (msgs_control) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.907203] (-) TimerEvent: {}
+[4.007512] (-) TimerEvent: {}
+[4.107790] (-) TimerEvent: {}
+[4.209606] (-) TimerEvent: {}
+[4.309913] (-) TimerEvent: {}
+[4.410606] (-) TimerEvent: {}
+[4.483703] (msgs_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter Development NumPy Development.Module Development.Embed\n'}
+[4.510712] (-) TimerEvent: {}
+[4.580785] (msgs_control) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter\n'}
+[4.589802] (msgs_control) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[4.593367] (msgs_control) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[4.610823] (-) TimerEvent: {}
+[4.612114] (msgs_control) StdoutLine: {'line': b'-- Configuring done (4.6s)\n'}
+[4.691665] (msgs_control) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[4.710931] (-) TimerEvent: {}
+[4.736314] (msgs_control) StdoutLine: {'line': b'-- Build files have been written to: /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control\n'}
+[4.753285] (msgs_control) CommandEnded: {'returncode': 0}
+[4.756296] (msgs_control) JobProgress: {'identifier': 'msgs_control', 'progress': 'build'}
+[4.756390] (msgs_control) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control', '--', '-j4', '-l4'], 'cwd': '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'n4tion', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/n4tion', 'OLDPWD': '/home/n4tion/master/sistemas-control', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2930', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2965', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=3a2cb8ef3e4b54f20d562c506afa0821', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install:/home/n4tion/master/sistemas-control/sim_pkg/install:/home/n4tion/master/sistemas-control/msgs_control/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'n4tion', 'MANAGERPIDFDID': '809', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'n4tion', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': 'b6601e06ccff4b56b9d36ad766109d74', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': '51d07c4fa13b849cec39d0ed6afa04ab', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'es_ES.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.A1GIY3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=3a2cb8ef3e4b54f20d562c506afa0821', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical'}), 'shell': False}
+[4.811046] (-) TimerEvent: {}
+[4.847135] (msgs_control) StdoutLine: {'line': b'[  2%] \x1b[1m\x1b[34mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[4.861714] (msgs_control) StdoutLine: {'line': b'[  5%] \x1b[1m\x1b[34mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[4.911187] (-) TimerEvent: {}
+[5.015613] (-) TimerEvent: {}
+[5.118319] (-) TimerEvent: {}
+[5.218629] (-) TimerEvent: {}
+[5.318935] (-) TimerEvent: {}
+[5.419249] (-) TimerEvent: {}
+[5.453661] (msgs_control) StdoutLine: {'line': b'[  5%] Built target msgs_control__rs\n'}
+[5.471461] (msgs_control) StdoutLine: {'line': b'[  5%] Built target msgs_control__rosidl_generator_type_description\n'}
+[5.496031] (msgs_control) StdoutLine: {'line': b'[  8%] \x1b[1m\x1b[34mGenerating C code for ROS interfaces\x1b[0m\n'}
+[5.512614] (msgs_control) StdoutLine: {'line': b'[ 11%] \x1b[1m\x1b[34mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[5.520611] (-) TimerEvent: {}
+[5.622779] (-) TimerEvent: {}
+[5.723148] (-) TimerEvent: {}
+[5.823435] (-) TimerEvent: {}
+[5.923725] (-) TimerEvent: {}
+[6.024051] (-) TimerEvent: {}
+[6.025920] (msgs_control) StdoutLine: {'line': b'[ 11%] Built target msgs_control__cpp\n'}
+[6.124623] (-) TimerEvent: {}
+[6.169102] (msgs_control) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/msgs_control__rosidl_generator_c.dir/rosidl_generator_c/msgs_control/srv/detail/sim_pid__type_support.c.o\x1b[0m\n'}
+[6.172203] (msgs_control) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/msgs_control__rosidl_generator_c.dir/rosidl_generator_c/msgs_control/srv/detail/sim_pid__functions.c.o\x1b[0m\n'}
+[6.172610] (msgs_control) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/msgs_control__rosidl_generator_c.dir/rosidl_generator_c/msgs_control/srv/detail/sim_pid__description.c.o\x1b[0m\n'}
+[6.226681] (-) TimerEvent: {}
+[6.278701] (msgs_control) StdoutLine: {'line': b'[ 22%] \x1b[1m\x1b[32mLinking C shared library libmsgs_control__rosidl_generator_c.so\x1b[0m\n'}
+[6.326775] (-) TimerEvent: {}
+[6.336463] (msgs_control) StdoutLine: {'line': b'[ 22%] Built target msgs_control__rosidl_generator_c\n'}
+[6.358664] (msgs_control) StdoutLine: {'line': b'[ 31%] \x1b[1m\x1b[34mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.358979] (msgs_control) StdoutLine: {'line': b'[ 31%] \x1b[1m\x1b[34mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.359191] (msgs_control) StdoutLine: {'line': b'[ 31%] \x1b[1m\x1b[34mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.361010] (msgs_control) StdoutLine: {'line': b'[ 34%] \x1b[1m\x1b[34mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.426883] (-) TimerEvent: {}
+[6.527207] (-) TimerEvent: {}
+[6.627598] (-) TimerEvent: {}
+[6.728602] (-) TimerEvent: {}
+[6.828946] (-) TimerEvent: {}
+[6.929239] (-) TimerEvent: {}
+[6.939852] (msgs_control) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_c.dir/rosidl_typesupport_c/msgs_control/srv/sim_pid__type_support.cpp.o\x1b[0m\n'}
+[6.991741] (msgs_control) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msgs_control/srv/sim_pid__type_support.cpp.o\x1b[0m\n'}
+[7.029614] (-) TimerEvent: {}
+[7.056430] (msgs_control) StdoutLine: {'line': b'[ 42%] \x1b[1m\x1b[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.129722] (-) TimerEvent: {}
+[7.178126] (msgs_control) StdoutLine: {'line': b'[ 42%] Built target msgs_control__rosidl_typesupport_c\n'}
+[7.184532] (msgs_control) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/msgs_control__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msgs_control/srv/detail/sim_pid__type_support.c.o\x1b[0m\n'}
+[7.229834] (-) TimerEvent: {}
+[7.289100] (msgs_control) StdoutLine: {'line': b'[ 48%] \x1b[1m\x1b[32mLinking C shared library libmsgs_control__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.313781] (msgs_control) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msgs_control/srv/detail/sim_pid__type_support_c.cpp.o\x1b[0m\n'}
+[7.330619] (-) TimerEvent: {}
+[7.363261] (msgs_control) StdoutLine: {'line': b'[ 51%] Built target msgs_control__rosidl_typesupport_introspection_c\n'}
+[7.383616] (msgs_control) StdoutLine: {'line': b'[ 54%] \x1b[1m\x1b[34mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[7.431536] (-) TimerEvent: {}
+[7.531916] (-) TimerEvent: {}
+[7.634832] (-) TimerEvent: {}
+[7.738438] (-) TimerEvent: {}
+[7.838768] (-) TimerEvent: {}
+[7.939089] (-) TimerEvent: {}
+[8.028281] (msgs_control) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msgs_control/srv/detail/sim_pid__type_support.cpp.o\x1b[0m\n'}
+[8.039200] (-) TimerEvent: {}
+[8.139528] (-) TimerEvent: {}
+[8.170670] (msgs_control) StdoutLine: {'line': b'[ 60%] \x1b[1m\x1b[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[8.239741] (-) TimerEvent: {}
+[8.290838] (msgs_control) StdoutLine: {'line': b'[ 60%] Built target msgs_control__rosidl_typesupport_cpp\n'}
+[8.339867] (-) TimerEvent: {}
+[8.440169] (-) TimerEvent: {}
+[8.521881] (msgs_control) StdoutLine: {'line': b'[ 62%] \x1b[1m\x1b[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[8.540275] (-) TimerEvent: {}
+[8.598859] (msgs_control) StdoutLine: {'line': b'[ 62%] Built target msgs_control__rosidl_typesupport_fastrtps_c\n'}
+[8.612589] (msgs_control) StdoutLine: {'line': b'[ 65%] \x1b[1m\x1b[34mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[8.640389] (-) TimerEvent: {}
+[8.741078] (-) TimerEvent: {}
+[8.841480] (-) TimerEvent: {}
+[8.941824] (-) TimerEvent: {}
+[9.018146] (msgs_control) StdoutLine: {'line': b'[ 68%] \x1b[1m\x1b[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[9.041915] (-) TimerEvent: {}
+[9.134876] (msgs_control) StdoutLine: {'line': b'[ 68%] Built target msgs_control__rosidl_typesupport_introspection_cpp\n'}
+[9.142023] (-) TimerEvent: {}
+[9.143523] (msgs_control) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/msgs_control__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msgs_control/srv/detail/dds_fastrtps/sim_pid__type_support.cpp.o\x1b[0m\n'}
+[9.242153] (-) TimerEvent: {}
+[9.342448] (-) TimerEvent: {}
+[9.442719] (-) TimerEvent: {}
+[9.543057] (-) TimerEvent: {}
+[9.643395] (-) TimerEvent: {}
+[9.743656] (-) TimerEvent: {}
+[9.844008] (-) TimerEvent: {}
+[9.944379] (-) TimerEvent: {}
+[10.044742] (-) TimerEvent: {}
+[10.145053] (-) TimerEvent: {}
+[10.234882] (msgs_control) StdoutLine: {'line': b'[ 74%] \x1b[1m\x1b[32mLinking CXX shared library libmsgs_control__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[10.245160] (-) TimerEvent: {}
+[10.345522] (-) TimerEvent: {}
+[10.377278] (msgs_control) StdoutLine: {'line': b'[ 74%] Built target msgs_control__rosidl_typesupport_fastrtps_cpp\n'}
+[10.413140] (msgs_control) StdoutLine: {'line': b'[ 74%] Built target msgs_control\n'}
+[10.441076] (msgs_control) StdoutLine: {'line': b'[ 77%] \x1b[1m\x1b[34mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[10.445628] (-) TimerEvent: {}
+[10.545944] (-) TimerEvent: {}
+[10.646218] (-) TimerEvent: {}
+[10.746592] (-) TimerEvent: {}
+[10.846869] (-) TimerEvent: {}
+[10.947189] (-) TimerEvent: {}
+[11.047523] (-) TimerEvent: {}
+[11.096902] (msgs_control) StdoutLine: {'line': b'[ 77%] Built target msgs_control__py\n'}
+[11.125078] (msgs_control) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding C object CMakeFiles/msgs_control__rosidl_generator_py.dir/rosidl_generator_py/msgs_control/srv/_sim_pid_s.c.o\x1b[0m\n'}
+[11.140916] (msgs_control) StdoutLine: {'line': b'[ 80%] Built target ament_cmake_python_sync_msgs_control\n'}
+[11.147650] (-) TimerEvent: {}
+[11.247993] (-) TimerEvent: {}
+[11.350712] (-) TimerEvent: {}
+[11.364894] (msgs_control) StdoutLine: {'line': b'[ 82%] \x1b[1m\x1b[32mLinking C shared library libmsgs_control__rosidl_generator_py.so\x1b[0m\n'}
+[11.438943] (msgs_control) StdoutLine: {'line': b'[ 82%] Built target msgs_control__rosidl_generator_py\n'}
+[11.451605] (-) TimerEvent: {}
+[11.477713] (msgs_control) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/msgs_control_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/msgs_control/_msgs_control_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[11.479672] (msgs_control) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/msgs_control_s__rosidl_typesupport_c.dir/rosidl_generator_py/msgs_control/_msgs_control_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[11.483341] (msgs_control) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/msgs_control_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/msgs_control/_msgs_control_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[11.551716] (-) TimerEvent: {}
+[11.652136] (-) TimerEvent: {}
+[11.701287] (msgs_control) StdoutLine: {'line': b'running egg_info\n'}
+[11.735642] (msgs_control) StdoutLine: {'line': b'[ 94%] \x1b[1m\x1b[32mLinking C shared module rosidl_generator_py/msgs_control/msgs_control_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[11.752233] (-) TimerEvent: {}
+[11.790949] (msgs_control) StdoutLine: {'line': b'[ 97%] \x1b[1m\x1b[32mLinking C shared module rosidl_generator_py/msgs_control/msgs_control_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[11.802698] (msgs_control) StdoutLine: {'line': b'creating msgs_control.egg-info\n'}
+[11.802922] (msgs_control) StdoutLine: {'line': b'writing msgs_control.egg-info/PKG-INFO\n'}
+[11.803060] (msgs_control) StdoutLine: {'line': b'writing dependency_links to msgs_control.egg-info/dependency_links.txt\n'}
+[11.803180] (msgs_control) StdoutLine: {'line': b'writing top-level names to msgs_control.egg-info/top_level.txt\n'}
+[11.807617] (msgs_control) StdoutLine: {'line': b"writing manifest file 'msgs_control.egg-info/SOURCES.txt'\n"}
+[11.833648] (msgs_control) StdoutLine: {'line': b'[100%] \x1b[1m\x1b[32mLinking C shared module rosidl_generator_py/msgs_control/msgs_control_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[11.847634] (msgs_control) StdoutLine: {'line': b'[100%] Built target msgs_control_s__rosidl_typesupport_c\n'}
+[11.852337] (-) TimerEvent: {}
+[11.900420] (msgs_control) StdoutLine: {'line': b'[100%] Built target msgs_control_s__rosidl_typesupport_introspection_c\n'}
+[11.900698] (msgs_control) StdoutLine: {'line': b'[100%] Built target msgs_control_s__rosidl_typesupport_fastrtps_c\n'}
+[11.952425] (-) TimerEvent: {}
+[12.001183] (msgs_control) StdoutLine: {'line': b"reading manifest file 'msgs_control.egg-info/SOURCES.txt'\n"}
+[12.002168] (msgs_control) StdoutLine: {'line': b"writing manifest file 'msgs_control.egg-info/SOURCES.txt'\n"}
+[12.051820] (msgs_control) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_msgs_control_egg\n'}
+[12.052548] (-) TimerEvent: {}
+[12.069723] (msgs_control) CommandEnded: {'returncode': 0}
+[12.070858] (msgs_control) JobProgress: {'identifier': 'msgs_control', 'progress': 'install'}
+[12.082754] (msgs_control) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control'], 'cwd': '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'n4tion', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/n4tion', 'OLDPWD': '/home/n4tion/master/sistemas-control', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2930', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2965', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=3a2cb8ef3e4b54f20d562c506afa0821', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install:/home/n4tion/master/sistemas-control/sim_pkg/install:/home/n4tion/master/sistemas-control/msgs_control/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'n4tion', 'MANAGERPIDFDID': '809', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'n4tion', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': 'b6601e06ccff4b56b9d36ad766109d74', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': '51d07c4fa13b849cec39d0ed6afa04ab', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'es_ES.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.A1GIY3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=3a2cb8ef3e4b54f20d562c506afa0821', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical'}), 'shell': False}
+[12.093489] (msgs_control) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.094821] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/ament_index/resource_index/rosidl_interfaces/msgs_control\n'}
+[12.095080] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/srv/SimPID.json\n'}
+[12.095279] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control\n'}
+[12.095470] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg\n'}
+[12.095684] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg/rosidl_generator_c__visibility_control.h\n'}
+[12.095874] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv\n'}
+[12.096058] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail\n'}
+[12.097107] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__type_support.h\n'}
+[12.097283] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__functions.h\n'}
+[12.097373] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__description.c\n'}
+[12.097451] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__type_support.c\n'}
+[12.097526] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__struct.h\n'}
+[12.097625] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__functions.c\n'}
+[12.097707] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/sim_pid.h\n'}
+[12.097838] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/library_path.sh\n'}
+[12.097918] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/library_path.dsv\n'}
+[12.097992] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_generator_c.so\n'}
+[12.098714] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_generator_c.so" to ""\n'}
+[12.098955] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control\n'}
+[12.099154] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg\n'}
+[12.099338] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[12.099508] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv\n'}
+[12.099768] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail\n'}
+[12.100026] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__rosidl_typesupport_fastrtps_c.h\n'}
+[12.100255] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_fastrtps_c.so\n'}
+[12.100466] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.100661] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control\n'}
+[12.100872] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg\n'}
+[12.101070] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[12.101253] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv\n'}
+[12.101426] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail\n'}
+[12.101602] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__rosidl_typesupport_introspection_c.h\n'}
+[12.101843] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__type_support.c\n'}
+[12.102032] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_introspection_c.so\n'}
+[12.102222] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.102399] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_c.so\n'}
+[12.102658] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_c.so" to ""\n'}
+[12.102872] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control\n'}
+[12.103107] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg\n'}
+[12.103370] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[12.103618] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv\n'}
+[12.103857] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/sim_pid.hpp\n'}
+[12.104083] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail\n'}
+[12.104321] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__type_support.hpp\n'}
+[12.104507] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__traits.hpp\n'}
+[12.104800] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__struct.hpp\n'}
+[12.105058] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__builder.hpp\n'}
+[12.105223] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control\n'}
+[12.105378] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg\n'}
+[12.105524] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[12.105669] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv\n'}
+[12.105794] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail\n'}
+[12.106012] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/dds_fastrtps\n'}
+[12.106098] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.106175] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.106258] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[12.106334] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control\n'}
+[12.111605] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv\n'}
+[12.111931] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail\n'}
+[12.112137] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__type_support.cpp\n'}
+[12.112335] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.112511] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_introspection_cpp.so\n'}
+[12.112701] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[12.112904] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_cpp.so\n'}
+[12.113093] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_cpp.so" to ""\n'}
+[12.113286] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/pythonpath.sh\n'}
+[12.113473] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/pythonpath.dsv\n'}
+[12.113671] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_fastrtps_c.so\n'}
+[12.113858] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.114045] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_introspection_c.so\n'}
+[12.114220] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.114403] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_c.so\n'}
+[12.114596] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_c.so" to ""\n'}
+[12.114775] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_generator_py.so\n'}
+[12.115724] (msgs_control) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_generator_py.so" to ""\n'}
+[12.115961] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust\n'}
+[12.116149] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/src\n'}
+[12.116328] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/src/lib.rs\n'}
+[12.116512] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/src/srv.rs\n'}
+[12.116712] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/src/srv\n'}
+[12.116900] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/src/srv/rmw.rs\n'}
+[12.117084] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/build.rs\n'}
+[12.117259] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/Cargo.toml\n'}
+[12.117436] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/srv/SimPID.idl\n'}
+[12.117632] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/srv/SimPID.srv\n'}
+[12.117807] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/ament_index/resource_index/package_run_dependencies/msgs_control\n'}
+[12.118062] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/ament_index/resource_index/parent_prefix_path/msgs_control\n'}
+[12.118289] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/ament_prefix_path.sh\n'}
+[12.118478] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/ament_prefix_path.dsv\n'}
+[12.118716] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/path.sh\n'}
+[12.118935] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/path.dsv\n'}
+[12.119162] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/local_setup.bash\n'}
+[12.119369] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/local_setup.fish\n'}
+[12.119544] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/local_setup.sh\n'}
+[12.119783] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/local_setup.zsh\n'}
+[12.119999] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/local_setup.dsv\n'}
+[12.120209] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/package.dsv\n'}
+[12.120414] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/ament_index/resource_index/packages/msgs_control\n'}
+[12.120635] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_generator_cExport.cmake\n'}
+[12.120816] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_generator_cExport-noconfig.cmake\n'}
+[12.121030] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[12.121225] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[12.121434] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_introspection_cExport.cmake\n'}
+[12.121637] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[12.121864] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_cExport.cmake\n'}
+[12.122094] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[12.122318] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_generator_cppExport.cmake\n'}
+[12.122610] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[12.123453] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[12.123680] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[12.123965] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[12.124213] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_cppExport.cmake\n'}
+[12.124469] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[12.124709] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_generator_pyExport.cmake\n'}
+[12.124942] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_generator_pyExport-noconfig.cmake\n'}
+[12.125183] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control-0.0.0-py3.14.egg-info\n'}
+[12.125420] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control-0.0.0-py3.14.egg-info/dependency_links.txt\n'}
+[12.125663] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control-0.0.0-py3.14.egg-info/top_level.txt\n'}
+[12.125867] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control-0.0.0-py3.14.egg-info/SOURCES.txt\n'}
+[12.126041] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control-0.0.0-py3.14.egg-info/PKG-INFO\n'}
+[12.126211] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control\n'}
+[12.126391] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/_msgs_control_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.126526] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/py.typed\n'}
+[12.126643] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/_msgs_control_s.ep.rosidl_typesupport_c.c\n'}
+[12.126724] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_c.so\n'}
+[12.126800] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_introspection_c.so\n'}
+[12.126874] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/_msgs_control_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.126947] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv\n'}
+[12.127021] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv/_sim_pid_s.c\n'}
+[12.127100] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv/_sim_pid.py\n'}
+[12.127175] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv/__init__.py\n'}
+[12.127262] (msgs_control) StdoutLine: {'line': b'-- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_fastrtps_c.so\n'}
+[12.127337] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/__init__.py\n'}
+[12.152606] (-) TimerEvent: {}
+[12.207774] (msgs_control) StdoutLine: {'line': b"Listing '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control'...\n"}
+[12.208065] (msgs_control) StdoutLine: {'line': b"Compiling '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/__init__.py'...\n"}
+[12.208252] (msgs_control) StdoutLine: {'line': b"Listing '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv'...\n"}
+[12.208422] (msgs_control) StdoutLine: {'line': b"Compiling '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv/__init__.py'...\n"}
+[12.208606] (msgs_control) StdoutLine: {'line': b"Compiling '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv/_sim_pid.py'...\n"}
+[12.220576] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/rosidl_cmake-extras.cmake\n'}
+[12.220945] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[12.222012] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[12.222200] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[12.222315] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[12.222647] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[12.222782] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[12.222957] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[12.223292] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_controlConfig.cmake\n'}
+[12.223522] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_controlConfig-version.cmake\n'}
+[12.223802] (msgs_control) StdoutLine: {'line': b'-- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/package.xml\n'}
+[12.228480] (msgs_control) CommandEnded: {'returncode': 0}
+[12.253125] (-) TimerEvent: {}
+[12.270183] (msgs_control) JobEnded: {'identifier': 'msgs_control', 'rc': 0}
+[12.272394] (genetic_pkg) JobStarted: {'identifier': 'genetic_pkg'}
+[12.353255] (-) TimerEvent: {}
+[12.453597] (-) TimerEvent: {}
+[12.553961] (-) TimerEvent: {}
+[12.654282] (-) TimerEvent: {}
+[12.754610] (-) TimerEvent: {}
+[12.854906] (-) TimerEvent: {}
+[12.955202] (-) TimerEvent: {}
+[13.055482] (-) TimerEvent: {}
+[13.155750] (-) TimerEvent: {}
+[13.256037] (-) TimerEvent: {}
+[13.356343] (-) TimerEvent: {}
+[13.456639] (-) TimerEvent: {}
+[13.556947] (-) TimerEvent: {}
+[13.657266] (-) TimerEvent: {}
+[13.725414] (genetic_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/genetic_pkg', 'build', '--build-base', '/home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build', 'install', '--record', '/home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/install.log', '--install-scripts', '$base/lib/genetic_pkg', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/n4tion/master/sistemas-control/ros2_ws/src/genetic_pkg', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'n4tion', 'XDG_SESSION_TYPE': 'wayland', 'PTYXIS_VERSION': '50.1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib:/opt/ros/lyrical/opt/gz_math_vendor/lib:/opt/ros/lyrical/opt/gz_utils_vendor/lib:/opt/ros/lyrical/opt/rviz_ogre_vendor/lib:/opt/ros/lyrical/lib/x86_64-linux-gnu:/opt/ros/lyrical/opt/gz_cmake_vendor/lib:/opt/ros/lyrical/lib', 'HOME': '/home/n4tion', 'OLDPWD': '/home/n4tion/master/sistemas-control', 'DESKTOP_SESSION': 'ubuntu', 'IM_CONFIG_ENTRY': 'profile', 'ROS_PYTHON_VERSION': '3', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2930', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2965', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=3a2cb8ef3e4b54f20d562c506afa0821', 'COLORTERM': 'truecolor', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install:/home/n4tion/master/sistemas-control/sim_pkg/install:/home/n4tion/master/sistemas-control/msgs_control/install', 'ROS_DISTRO': 'lyrical', 'LOGNAME': 'n4tion', 'MANAGERPIDFDID': '809', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/dbus.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'n4tion', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'FLATPAK_TTY_PROGRESS': '1', 'PATH': '/opt/ros/lyrical/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'INVOCATION_ID': 'b6601e06ccff4b56b9d36ad766109d74', 'XDG_MENU_PREFIX': 'gnome-', 'PTYXIS_PROFILE': '51d07c4fa13b849cec39d0ed6afa04ab', 'GNOME_SETUP_DISPLAY': 'unix:/tmp/.X11-unix/X1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'es_ES.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.A1GIY3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/gcr/ssh', 'AMENT_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=3a2cb8ef3e4b54f20d562c506afa0821', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'XDG_SESSION_EXTRA_DEVICE_ACCESS': 'render:accel', 'PYTHONPATH': '/home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control/lib/python3.14/site-packages:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg/lib/python3.14/site-packages:/opt/ros/lyrical/opt/gz_math_vendor/lib/python:/opt/ros/lyrical/lib/python3.14/site-packages', 'COLCON': '1', 'QT_IM_MODULES': 'wayland;ibus', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '8400', 'CMAKE_PREFIX_PATH': '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/opt/ros/lyrical/opt/gz_math_vendor:/opt/ros/lyrical/opt/gz_utils_vendor:/opt/ros/lyrical/opt/gz_cmake_vendor'}), 'shell': False}
+[13.757378] (-) TimerEvent: {}
+[13.857745] (-) TimerEvent: {}
+[13.958317] (-) TimerEvent: {}
+[14.032464] (genetic_pkg) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'\n"}
+[14.032758] (genetic_pkg) StderrLine: {'line': b'  warnings.warn(msg)\n'}
+[14.058411] (-) TimerEvent: {}
+[14.158709] (-) TimerEvent: {}
+[14.259052] (-) TimerEvent: {}
+[14.311711] (genetic_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[14.351603] (genetic_pkg) StdoutLine: {'line': b'creating ../../build/genetic_pkg/genetic_pkg.egg-info\n'}
+[14.351903] (genetic_pkg) StdoutLine: {'line': b'writing ../../build/genetic_pkg/genetic_pkg.egg-info/PKG-INFO\n'}
+[14.352697] (genetic_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/genetic_pkg/genetic_pkg.egg-info/dependency_links.txt\n'}
+[14.353027] (genetic_pkg) StdoutLine: {'line': b'writing entry points to ../../build/genetic_pkg/genetic_pkg.egg-info/entry_points.txt\n'}
+[14.353314] (genetic_pkg) StdoutLine: {'line': b'writing requirements to ../../build/genetic_pkg/genetic_pkg.egg-info/requires.txt\n'}
+[14.353546] (genetic_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/genetic_pkg/genetic_pkg.egg-info/top_level.txt\n'}
+[14.353702] (genetic_pkg) StdoutLine: {'line': b"writing manifest file '../../build/genetic_pkg/genetic_pkg.egg-info/SOURCES.txt'\n"}
+[14.359143] (-) TimerEvent: {}
+[14.439405] (genetic_pkg) StdoutLine: {'line': b"reading manifest file '../../build/genetic_pkg/genetic_pkg.egg-info/SOURCES.txt'\n"}
+[14.439749] (genetic_pkg) StdoutLine: {'line': b"adding license file 'LICENSE'\n"}
+[14.440551] (genetic_pkg) StdoutLine: {'line': b"writing manifest file '../../build/genetic_pkg/genetic_pkg.egg-info/SOURCES.txt'\n"}
+[14.440888] (genetic_pkg) StdoutLine: {'line': b'running build\n'}
+[14.441123] (genetic_pkg) StdoutLine: {'line': b'running build_py\n'}
+[14.441308] (genetic_pkg) StdoutLine: {'line': b'creating /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build/lib/genetic_pkg\n'}
+[14.441513] (genetic_pkg) StdoutLine: {'line': b'copying genetic_pkg/genetic.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build/lib/genetic_pkg\n'}
+[14.441785] (genetic_pkg) StdoutLine: {'line': b'copying genetic_pkg/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build/lib/genetic_pkg\n'}
+[14.442190] (genetic_pkg) StdoutLine: {'line': b'running install\n'}
+[14.447937] (genetic_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[14.459252] (-) TimerEvent: {}
+[14.491014] (genetic_pkg) StdoutLine: {'line': b'creating /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg\n'}
+[14.491319] (genetic_pkg) StdoutLine: {'line': b'copying /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build/lib/genetic_pkg/genetic.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg\n'}
+[14.492667] (genetic_pkg) StdoutLine: {'line': b'copying /home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/build/lib/genetic_pkg/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg\n'}
+[14.492810] (genetic_pkg) StdoutLine: {'line': b'byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg/genetic.py to genetic.cpython-314.pyc\n'}
+[14.496525] (genetic_pkg) StdoutLine: {'line': b'byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg/__init__.py to __init__.cpython-314.pyc\n'}
+[14.496910] (genetic_pkg) StdoutLine: {'line': b'running install_data\n'}
+[14.497293] (genetic_pkg) StdoutLine: {'line': b'creating /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/share/ament_index/resource_index/packages\n'}
+[14.497622] (genetic_pkg) StdoutLine: {'line': b'copying resource/genetic_pkg -> /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/share/ament_index/resource_index/packages\n'}
+[14.498113] (genetic_pkg) StdoutLine: {'line': b'copying package.xml -> /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/share/genetic_pkg\n'}
+[14.498480] (genetic_pkg) StdoutLine: {'line': b'copying launch/genetic.launch.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/share/genetic_pkg\n'}
+[14.498735] (genetic_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[14.540060] (genetic_pkg) StdoutLine: {'line': b'Copying ../../build/genetic_pkg/genetic_pkg.egg-info to /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/python3.14/site-packages/genetic_pkg-0.0.0-py3.14.egg-info\n'}
+[14.541648] (genetic_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[14.559337] (-) TimerEvent: {}
+[14.659612] (-) TimerEvent: {}
+[14.759711] (genetic_pkg) StdoutLine: {'line': b'Installing genetic_node script to /home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg/lib/genetic_pkg\n'}
+[14.759953] (-) TimerEvent: {}
+[14.760665] (genetic_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/n4tion/master/sistemas-control/ros2_ws/build/genetic_pkg/install.log'\n"}
+[14.812980] (genetic_pkg) CommandEnded: {'returncode': 0}
+[14.825194] (genetic_pkg) JobEnded: {'identifier': 'genetic_pkg', 'rc': 0}
+[14.826371] (-) EventReactorShutdown: {}
