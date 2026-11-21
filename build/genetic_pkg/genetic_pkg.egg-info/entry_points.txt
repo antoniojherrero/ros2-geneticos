@@ -1,0 +1,2 @@
+[console_scripts]
+genetic_node = genetic_pkg.genetic:main

@@ -1,0 +1,78 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target"
+		],
+		"files" : 
+		[
+			"/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/msgs_control__rs/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 32,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"id" : "msgs_control__rs::@df525daf5567270c4119",
+	"name" : "msgs_control__rs",
+	"paths" : 
+	{
+		"build" : "msgs_control__rs",
+		"source" : "/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/msgs_control__rs"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1,
+				2
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/msgs_control__rs/CMakeFiles/msgs_control__rs",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/msgs_control__rs/CMakeFiles/msgs_control__rs.rule",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/rosidl_generator_rs/msgs_control/rust/src/lib.rs.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

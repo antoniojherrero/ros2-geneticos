@@ -1,0 +1,33 @@
+{
+  "package_name": "msgs_control",
+  "output_dir": "/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/rosidl_generator_py/msgs_control",
+  "template_dir": "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource",
+  "idl_tuples": [
+    "/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/rosidl_adapter/msgs_control:srv/SimPID.idl"
+  ],
+  "ros_interface_dependencies": [
+    "service_msgs:/opt/ros/lyrical/share/service_msgs/msg/ServiceEventInfo.idl",
+    "builtin_interfaces:/opt/ros/lyrical/share/builtin_interfaces/msg/Duration.idl",
+    "builtin_interfaces:/opt/ros/lyrical/share/builtin_interfaces/msg/Time.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py",
+    "/opt/ros/lyrical/lib/python3.14/site-packages/rosidl_generator_py/__init__.py",
+    "/opt/ros/lyrical/lib/python3.14/site-packages/rosidl_generator_py/generate_py_impl.py",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_action_pkg_typesupport_entry_point.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_action.py.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_idl_pkg_typesupport_entry_point.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_idl_support.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_idl.py.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_msg_check_fields.py.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_msg_pkg_typesupport_entry_point.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_msg_support.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_msg.py.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_srv_pkg_typesupport_entry_point.c.em",
+    "/opt/ros/lyrical/share/rosidl_generator_py/cmake/../resource/_srv.py.em",
+    "/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/rosidl_adapter/msgs_control/srv/SimPID.idl",
+    "/opt/ros/lyrical/share/service_msgs/msg/ServiceEventInfo.idl",
+    "/opt/ros/lyrical/share/builtin_interfaces/msg/Duration.idl",
+    "/opt/ros/lyrical/share/builtin_interfaces/msg/Time.idl"
+  ]
+}

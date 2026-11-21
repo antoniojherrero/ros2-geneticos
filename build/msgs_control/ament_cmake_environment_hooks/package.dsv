@@ -1,0 +1,5 @@
+source;share/msgs_control/local_setup.bash
+source;share/msgs_control/local_setup.dsv
+source;share/msgs_control/local_setup.fish
+source;share/msgs_control/local_setup.sh
+source;share/msgs_control/local_setup.zsh

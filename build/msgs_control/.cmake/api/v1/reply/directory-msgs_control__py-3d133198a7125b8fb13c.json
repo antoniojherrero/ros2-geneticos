@@ -1,0 +1,19 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "msgs_control__py",
+		"source" : "/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control/msgs_control__py"
+	}
+}
