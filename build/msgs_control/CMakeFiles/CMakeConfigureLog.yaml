@@ -35674,3 +35674,1340 @@ events:
         - "/usr/pkg"
         - "/opt"
 ...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/rcutils/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/rcutils/cmake/rcutilsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_runtime_c/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_runtime_c/cmake/rosidl_runtime_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_fastrtps_c/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_fastrtps_c/cmake/rosidl_typesupport_fastrtps_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/rosidl_typesupport_c-extras.cmake:13 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/rosidl_typesupport_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generators-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generatorsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/rosidl_default_generatorsConfig.cmake:41 (include)"
+      - "CMakeLists.txt:26 (find_package)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rcutils"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/librcutils.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/rosidl_runtime_c/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/rosidl_runtime_c/cmake/rosidl_runtime_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_fastrtps_c/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_fastrtps_c/cmake/rosidl_typesupport_fastrtps_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/rosidl_typesupport_c-extras.cmake:13 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/rosidl_typesupport_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generators-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generatorsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/rosidl_default_generatorsConfig.cmake:41 (include)"
+      - "CMakeLists.txt:26 (find_package)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosidl_runtime_c"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/librosidl_runtime_c.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/rosidl_typesupport_fastrtps_c/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_fastrtps_c/cmake/rosidl_typesupport_fastrtps_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/rosidl_typesupport_c-extras.cmake:13 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/rosidl_typesupport_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generators-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generatorsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/rosidl_default_generatorsConfig.cmake:41 (include)"
+      - "CMakeLists.txt:26 (find_package)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosidl_typesupport_fastrtps_c"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/librosidl_typesupport_fastrtps_c.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/rosidl_typesupport_introspection_c/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_introspection_c/cmake/rosidl_typesupport_introspection_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/rosidl_typesupport_c-extras.cmake:13 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/rosidl_typesupport_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generators-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generatorsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/rosidl_default_generatorsConfig.cmake:41 (include)"
+      - "CMakeLists.txt:26 (find_package)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosidl_typesupport_introspection_c"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/librosidl_typesupport_introspection_c.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/rcpputils/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/rcpputils/cmake/rcpputilsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/rosidl_typesupport_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generators-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generatorsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/rosidl_default_generatorsConfig.cmake:41 (include)"
+      - "CMakeLists.txt:26 (find_package)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rcpputils"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/librcpputils.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_c/cmake/rosidl_typesupport_cConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generators-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generatorsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/rosidl_default_generatorsConfig.cmake:41 (include)"
+      - "CMakeLists.txt:26 (find_package)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosidl_typesupport_c"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/librosidl_typesupport_c.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/rmw/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/rmw/cmake/rmwConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_fastrtps_cpp/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_fastrtps_cpp/cmake/rosidl_typesupport_fastrtps_cppConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cpp-extras.cmake:13 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cppConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generators-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generatorsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/rosidl_default_generatorsConfig.cmake:41 (include)"
+      - "CMakeLists.txt:26 (find_package)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rmw"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/librmw.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/rosidl_typesupport_fastrtps_cpp/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_fastrtps_cpp/cmake/rosidl_typesupport_fastrtps_cppConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cpp-extras.cmake:13 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cppConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generators-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generatorsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/rosidl_default_generatorsConfig.cmake:41 (include)"
+      - "CMakeLists.txt:26 (find_package)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosidl_typesupport_fastrtps_cpp"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/librosidl_typesupport_fastrtps_cpp.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/rosidl_typesupport_introspection_cpp/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_introspection_cpp/cmake/rosidl_typesupport_introspection_cppConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cpp-extras.cmake:13 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cppConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generators-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generatorsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/rosidl_default_generatorsConfig.cmake:41 (include)"
+      - "CMakeLists.txt:26 (find_package)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosidl_typesupport_introspection_cpp"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/librosidl_typesupport_introspection_cpp.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/rosidl_typesupport_cpp/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cppConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generators-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_core_generators/cmake/rosidl_core_generatorsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/rosidl_default_generators/cmake/rosidl_default_generatorsConfig.cmake:41 (include)"
+      - "CMakeLists.txt:26 (find_package)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rosidl_typesupport_cpp"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/librosidl_typesupport_cpp.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/builtin_interfaces/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/builtin_interfaces/cmake/builtin_interfacesConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/service_msgsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:176 (find_package)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "builtin_interfaces__rosidl_generator_c"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_generator_c.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/builtin_interfaces/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/builtin_interfaces/cmake/builtin_interfacesConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/service_msgsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:176 (find_package)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "builtin_interfaces__rosidl_typesupport_c"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_typesupport_c.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/builtin_interfaces/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/builtin_interfaces/cmake/builtin_interfacesConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/service_msgsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:176 (find_package)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "builtin_interfaces__rosidl_typesupport_cpp"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_typesupport_cpp.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/builtin_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake:18 (find_library)"
+      - "/opt/ros/lyrical/share/builtin_interfaces/cmake/builtin_interfacesConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/service_msgsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:176 (find_package)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "builtin_interfaces__rosidl_typesupport_fastrtps_c"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/"
+    found: "/opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_c.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/builtin_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake:18 (find_library)"
+      - "/opt/ros/lyrical/share/builtin_interfaces/cmake/builtin_interfacesConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/service_msgsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:176 (find_package)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "builtin_interfaces__rosidl_typesupport_fastrtps_cpp"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/"
+    found: "/opt/ros/lyrical/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_cpp.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/service_msgs/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/service_msgsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:176 (find_package)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "service_msgs__rosidl_generator_c"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/libservice_msgs__rosidl_generator_c.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/service_msgs/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/service_msgsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:176 (find_package)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "service_msgs__rosidl_typesupport_c"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/libservice_msgs__rosidl_typesupport_c.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/service_msgs/cmake/ament_cmake_export_libraries-extras.cmake:40 (find_library)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/service_msgsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:176 (find_package)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "service_msgs__rosidl_typesupport_cpp"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+      - "/opt/ros/lyrical/lib/"
+    searched_directories:
+      - "/opt/ros/lyrical/lib/x86_64-linux-gnu/"
+    found: "/opt/ros/lyrical/lib/libservice_msgs__rosidl_typesupport_cpp.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/service_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake:18 (find_library)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/service_msgsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:176 (find_package)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "service_msgs__rosidl_typesupport_fastrtps_c"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/"
+    found: "/opt/ros/lyrical/lib/libservice_msgs__rosidl_typesupport_fastrtps_c.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/opt/ros/lyrical/share/service_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake:18 (find_library)"
+      - "/opt/ros/lyrical/share/service_msgs/cmake/service_msgsConfig.cmake:41 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:176 (find_package)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "library"
+    variable: "_lib"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "service_msgs__rosidl_typesupport_fastrtps_cpp"
+    candidate_directories:
+      - "/opt/ros/lyrical/lib/"
+    found: "/opt/ros/lyrical/lib/libservice_msgs__rosidl_typesupport_fastrtps_cpp.so"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindPython/Support.cmake:4093 (find_path)"
+      - "/usr/share/cmake-4.2/Modules/FindPython3.cmake:671 (include)"
+      - "/opt/ros/lyrical/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:36 (find_package)"
+      - "/opt/ros/lyrical/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)"
+      - "/opt/ros/lyrical/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:280 (ament_execute_extensions)"
+      - "CMakeLists.txt:28 (rosidl_generate_interfaces)"
+    mode: "path"
+    variable: "_Python3_NumPy_INCLUDE_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "numpy/arrayobject.h"
+      - "numpy/numpyconfig.h"
+    candidate_directories:
+      - "/usr/lib/x86_64-linux-gnu/python3-numpy/numpy/_core/include/"
+    found: "/usr/lib/x86_64-linux-gnu/python3-numpy/numpy/_core/include/"
+    search_context:
+      ENV{CMAKE_PREFIX_PATH}:
+        - "/opt/ros/lyrical/opt/gz_math_vendor"
+        - "/opt/ros/lyrical/opt/gz_utils_vendor"
+        - "/opt/ros/lyrical/opt/gz_cmake_vendor"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/opt/ros/lyrical"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg"
+      ENV{PATH}:
+        - "/opt/ros/lyrical/bin"
+        - "/home/n4tion/.local/bin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/snap/bin"
+        - "/snap/bin"
+        - "/home/upm/.local/bin"
+      CMAKE_INSTALL_PREFIX: "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+...

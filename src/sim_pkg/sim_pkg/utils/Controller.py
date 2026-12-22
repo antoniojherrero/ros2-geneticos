@@ -5,7 +5,7 @@ class Controller:
         self.Ki = 0.0
         self.Kd = 0.0
         self.Angular_speed_reference = 0.0
-        self.Controller_T = 0.001
+        self.Controller_T = 0.1
         self.motor_sim = DC_motor_sim()
         self.motor_speed_anterior = 0
         self.I_anterior = 0

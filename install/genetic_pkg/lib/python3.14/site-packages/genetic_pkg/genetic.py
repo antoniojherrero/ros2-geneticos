@@ -28,7 +28,7 @@ class Genetico(Node):
 
         # Fitness
         self.Fitness = 0
-        self.w = (25., .6, 200., 15.)  # weight of ts, d, overshoot, ess
+        self.w = (30., .6, 200., 15.)  # weight of ts, d, overshoot, ess
 
     def llamada_control(self, Gen_Kp, Gen_Ki, Gen_Kd):
         # Preparar peticion al servicio /serv/sim_pid
@@ -47,7 +47,7 @@ class Genetico(Node):
         Ess = abs(response.ess)
         Ts = abs(response.ts)
 
-        Fitness = (
+        Fitness = (1/5)*(
             self.w[0] * Ts +
             self.w[1] * d +
             self.w[2] * overshoot +
@@ -127,7 +127,7 @@ class Genetico(Node):
 
             # Selecci\u00f3n de padres mediante torneo de longitud T
             parents = []
-            T = 8  # Se seleccionan 8 cromosomas de manera aleatoria para el torneo. Nos quedaremos con el de menor funci\u00f3n de fitness
+            T = 5  # Se seleccionan 8 cromosomas de manera aleatoria para el torneo. Nos quedaremos con el de menor funci\u00f3n de fitness
             parents = self.selection_tournament(population_size, evaluated_population, T)
 
             # Cruzamiento y mutaci\u00f3n para generar descendencia

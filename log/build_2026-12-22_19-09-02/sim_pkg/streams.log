@@ -1,0 +1,35 @@
+[1.787s] Invoking command in '/home/n4tion/master/sistemas-control/ros2_ws/src/sim_pkg': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sim_pkg build --build-base /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build install --record /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/install.log --install-scripts $base/lib/sim_pkg --single-version-externally-managed install_data
+[2.092s] /usr/lib/python3/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[2.092s]   warnings.warn(msg)
+[2.387s] running egg_info
+[2.436s] writing ../../build/sim_pkg/sim_pkg.egg-info/PKG-INFO
+[2.437s] writing dependency_links to ../../build/sim_pkg/sim_pkg.egg-info/dependency_links.txt
+[2.438s] writing entry points to ../../build/sim_pkg/sim_pkg.egg-info/entry_points.txt
+[2.438s] writing requirements to ../../build/sim_pkg/sim_pkg.egg-info/requires.txt
+[2.438s] writing top-level names to ../../build/sim_pkg/sim_pkg.egg-info/top_level.txt
+[2.539s] reading manifest file '../../build/sim_pkg/sim_pkg.egg-info/SOURCES.txt'
+[2.540s] writing manifest file '../../build/sim_pkg/sim_pkg.egg-info/SOURCES.txt'
+[2.541s] running build
+[2.541s] running build_py
+[2.541s] copying sim_pkg/sim_manual.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg
+[2.542s] copying sim_pkg/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg
+[2.542s] copying sim_pkg/sim_node.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg
+[2.542s] copying sim_pkg/utils/DC_motor_sim.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils
+[2.543s] copying sim_pkg/utils/Controller.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils
+[2.543s] copying sim_pkg/utils/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils
+[2.543s] copying sim_pkg/utils/Performance.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils
+[2.544s] running install
+[2.551s] running install_lib
+[2.601s] copying /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils/Controller.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils
+[2.602s] byte-compiling /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg/utils/Controller.py to Controller.cpython-314.pyc
+[2.603s] running install_data
+[2.604s] copying resource/sim_pkg -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/share/ament_index/resource_index/packages
+[2.604s] copying package.xml -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/share/sim_pkg
+[2.605s] copying launch/sim_srv.launch.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/share/sim_pkg
+[2.605s] running install_egg_info
+[2.652s] removing '/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg-0.0.0-py3.14.egg-info' (and everything under it)
+[2.653s] Copying ../../build/sim_pkg/sim_pkg.egg-info to /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg-0.0.0-py3.14.egg-info
+[2.654s] running install_scripts
+[2.891s] Installing simulator script to /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/sim_pkg
+[2.892s] writing list of installed files to '/home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/install.log'
+[2.954s] Invoked command in '/home/n4tion/master/sistemas-control/ros2_ws/src/sim_pkg' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/sim_pkg build --build-base /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build install --record /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/install.log --install-scripts $base/lib/sim_pkg --single-version-externally-managed install_data

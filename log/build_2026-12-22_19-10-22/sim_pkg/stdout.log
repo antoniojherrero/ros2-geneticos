@@ -1,0 +1,29 @@
+running egg_info
+writing ../../build/sim_pkg/sim_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/sim_pkg/sim_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/sim_pkg/sim_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/sim_pkg/sim_pkg.egg-info/requires.txt
+writing top-level names to ../../build/sim_pkg/sim_pkg.egg-info/top_level.txt
+reading manifest file '../../build/sim_pkg/sim_pkg.egg-info/SOURCES.txt'
+writing manifest file '../../build/sim_pkg/sim_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+copying sim_pkg/sim_manual.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg
+copying sim_pkg/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg
+copying sim_pkg/sim_node.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg
+copying sim_pkg/utils/DC_motor_sim.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils
+copying sim_pkg/utils/Controller.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils
+copying sim_pkg/utils/__init__.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils
+copying sim_pkg/utils/Performance.py -> /home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/build/lib/sim_pkg/utils
+running install
+running install_lib
+running install_data
+copying resource/sim_pkg -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/share/sim_pkg
+copying launch/sim_srv.launch.py -> /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/share/sim_pkg
+running install_egg_info
+removing '/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg-0.0.0-py3.14.egg-info' (and everything under it)
+Copying ../../build/sim_pkg/sim_pkg.egg-info to /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/python3.14/site-packages/sim_pkg-0.0.0-py3.14.egg-info
+running install_scripts
+Installing simulator script to /home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg/lib/sim_pkg
+writing list of installed files to '/home/n4tion/master/sistemas-control/ros2_ws/build/sim_pkg/install.log'

@@ -1,1 +1,1 @@
-/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control:/home/n4tion/master/sistemas-control/msgs_control/install/msgs_control:/home/n4tion/master/sistemas-control/sim_pkg/install/sim_pkg:/opt/ros/lyrical
+/opt/ros/lyrical:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control

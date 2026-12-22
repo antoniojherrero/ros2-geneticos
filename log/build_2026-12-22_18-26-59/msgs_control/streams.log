@@ -1,0 +1,164 @@
+[0.031s] Invoking command in '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control -- -j4 -l4
+[0.145s] [  2%] Built target msgs_control__rosidl_generator_type_description
+[0.151s] [  5%] Built target msgs_control__rs
+[0.189s] [ 20%] Built target msgs_control__rosidl_generator_c
+[0.192s] [ 22%] Built target msgs_control__cpp
+[0.245s] [ 31%] Built target msgs_control__rosidl_typesupport_introspection_c
+[0.253s] [ 40%] Built target msgs_control__rosidl_typesupport_fastrtps_c
+[0.255s] [ 48%] Built target msgs_control__rosidl_typesupport_c
+[0.299s] [ 57%] Built target msgs_control__rosidl_typesupport_fastrtps_cpp
+[0.347s] [ 65%] Built target msgs_control__rosidl_typesupport_cpp
+[0.354s] [ 74%] Built target msgs_control__rosidl_typesupport_introspection_cpp
+[0.395s] [ 74%] Built target msgs_control
+[0.427s] [ 77%] Built target msgs_control__py
+[0.463s] [ 82%] Built target msgs_control__rosidl_generator_py
+[0.502s] [ 82%] Built target ament_cmake_python_sync_msgs_control
+[0.522s] [ 88%] Built target msgs_control_s__rosidl_typesupport_fastrtps_c
+[1.032s] running egg_info
+[1.091s] writing msgs_control.egg-info/PKG-INFO
+[1.091s] writing dependency_links to msgs_control.egg-info/dependency_links.txt
+[1.092s] writing top-level names to msgs_control.egg-info/top_level.txt
+[1.256s] reading manifest file 'msgs_control.egg-info/SOURCES.txt'
+[1.257s] writing manifest file 'msgs_control.egg-info/SOURCES.txt'
+[1.326s] [ 88%] Built target ament_cmake_python_build_msgs_control_egg
+[1.372s] [ 94%] Built target msgs_control_s__rosidl_typesupport_c
+[1.377s] [100%] Built target msgs_control_s__rosidl_typesupport_introspection_c
+[1.394s] Invoked command in '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control -- -j4 -l4
+[1.412s] Invoking command in '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control
+[1.426s] -- Install configuration: ""
+[1.427s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/ament_index/resource_index/rosidl_interfaces/msgs_control
+[1.427s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/srv/SimPID.json
+[1.427s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control
+[1.428s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg
+[1.428s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg/rosidl_generator_c__visibility_control.h
+[1.428s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv
+[1.429s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail
+[1.429s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__type_support.h
+[1.429s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__functions.h
+[1.429s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__description.c
+[1.429s] -- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__type_support.c
+[1.430s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__struct.h
+[1.430s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__functions.c
+[1.430s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/sim_pid.h
+[1.430s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/library_path.sh
+[1.430s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/library_path.dsv
+[1.431s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_generator_c.so
+[1.431s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control
+[1.431s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg
+[1.431s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.431s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv
+[1.432s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail
+[1.433s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__rosidl_typesupport_fastrtps_c.h
+[1.433s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_fastrtps_c.so
+[1.433s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control
+[1.433s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg
+[1.434s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.434s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv
+[1.434s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail
+[1.434s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__rosidl_typesupport_introspection_c.h
+[1.434s] -- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__type_support.c
+[1.435s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_introspection_c.so
+[1.435s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_c.so
+[1.435s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control
+[1.435s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg
+[1.435s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.436s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv
+[1.436s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/sim_pid.hpp
+[1.436s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail
+[1.437s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__type_support.hpp
+[1.437s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__traits.hpp
+[1.437s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__struct.hpp
+[1.437s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__builder.hpp
+[1.438s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control
+[1.438s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg
+[1.438s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.439s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv
+[1.440s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail
+[1.440s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/dds_fastrtps
+[1.440s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__rosidl_typesupport_fastrtps_cpp.hpp
+[1.440s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_fastrtps_cpp.so
+[1.441s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control
+[1.441s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv
+[1.441s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail
+[1.441s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__type_support.cpp
+[1.442s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/include/msgs_control/msgs_control/srv/detail/sim_pid__rosidl_typesupport_introspection_cpp.hpp
+[1.442s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_introspection_cpp.so
+[1.443s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_typesupport_cpp.so
+[1.443s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/pythonpath.sh
+[1.443s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/pythonpath.dsv
+[1.444s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_fastrtps_c.so
+[1.444s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_introspection_c.so
+[1.444s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_c.so
+[1.444s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/libmsgs_control__rosidl_generator_py.so
+[1.445s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust
+[1.445s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/src
+[1.445s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/src/lib.rs
+[1.445s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/src/srv.rs
+[1.445s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/src/srv
+[1.446s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/src/srv/rmw.rs
+[1.446s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/build.rs
+[1.446s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/rust/Cargo.toml
+[1.446s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/srv/SimPID.idl
+[1.446s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/srv/SimPID.srv
+[1.447s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/ament_index/resource_index/package_run_dependencies/msgs_control
+[1.447s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/ament_index/resource_index/parent_prefix_path/msgs_control
+[1.447s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/ament_prefix_path.sh
+[1.448s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/ament_prefix_path.dsv
+[1.448s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/path.sh
+[1.448s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/environment/path.dsv
+[1.448s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/local_setup.bash
+[1.448s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/local_setup.fish
+[1.448s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/local_setup.sh
+[1.449s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/local_setup.zsh
+[1.449s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/local_setup.dsv
+[1.449s] -- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/package.dsv
+[1.449s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/ament_index/resource_index/packages/msgs_control
+[1.449s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_generator_cExport.cmake
+[1.449s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_generator_cExport-noconfig.cmake
+[1.450s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_typesupport_fastrtps_cExport.cmake
+[1.450s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.450s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_introspection_cExport.cmake
+[1.450s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.450s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_cExport.cmake
+[1.450s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_cExport-noconfig.cmake
+[1.451s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_generator_cppExport.cmake
+[1.451s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.451s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.451s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_introspection_cppExport.cmake
+[1.451s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.451s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_cppExport.cmake
+[1.452s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_control__rosidl_typesupport_cppExport-noconfig.cmake
+[1.452s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_generator_pyExport.cmake
+[1.452s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/export_msgs_control__rosidl_generator_pyExport-noconfig.cmake
+[1.452s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control-0.0.0-py3.14.egg-info
+[1.452s] -- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control-0.0.0-py3.14.egg-info/dependency_links.txt
+[1.452s] -- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control-0.0.0-py3.14.egg-info/top_level.txt
+[1.452s] -- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control-0.0.0-py3.14.egg-info/SOURCES.txt
+[1.453s] -- Installing: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control-0.0.0-py3.14.egg-info/PKG-INFO
+[1.453s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control
+[1.453s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/_msgs_control_s.ep.rosidl_typesupport_introspection_c.c
+[1.453s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/py.typed
+[1.453s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/_msgs_control_s.ep.rosidl_typesupport_c.c
+[1.454s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_c.so
+[1.454s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_introspection_c.so
+[1.454s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/_msgs_control_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.454s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv
+[1.454s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv/_sim_pid_s.c
+[1.454s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv/_sim_pid.py
+[1.454s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv/__init__.py
+[1.455s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/msgs_control_s__rosidl_typesupport_fastrtps_c.so
+[1.455s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/__init__.py
+[1.543s] Listing '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control'...
+[1.543s] Listing '/home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/lib/python3.14/site-packages/msgs_control/srv'...
+[1.557s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/rosidl_cmake-extras.cmake
+[1.557s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.557s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.557s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/ament_cmake_export_libraries-extras.cmake
+[1.557s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/ament_cmake_export_targets-extras.cmake
+[1.558s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.558s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.558s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[1.558s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_controlConfig.cmake
+[1.558s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/cmake/msgs_controlConfig-version.cmake
+[1.558s] -- Up-to-date: /home/n4tion/master/sistemas-control/ros2_ws/install/msgs_control/share/msgs_control/package.xml
+[1.561s] Invoked command in '/home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/lyrical:/home/n4tion/master/sistemas-control/ros2_ws/install/genetic_pkg:/home/n4tion/master/sistemas-control/ros2_ws/install/sim_pkg DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/n4tion/master/sistemas-control/ros2_ws/build/msgs_control

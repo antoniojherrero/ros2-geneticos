@@ -28,7 +28,7 @@ class Genetico(Node):
 
         # Fitness
         self.Fitness = 0
-        self.w = (25., .6, 200., 15.)  # weight of ts, d, overshoot, ess
+        self.w = (30., .6, 200., 15.)  # weight of ts, d, overshoot, ess
 
     def llamada_control(self, Gen_Kp, Gen_Ki, Gen_Kd):
         # Preparar peticion al servicio /serv/sim_pid
@@ -193,11 +193,11 @@ class dibujacontrol:
 def main(args=None):
     rclpy.init(args=args)
 
-    population_size = 200
+    population_size = 100
     chromosome_length = 3
     generations = 200
-    mutation_rate = 0.2
-    crossover_rate = 0.7
+    mutation_rate = 0.1
+    crossover_rate = 0.6
 
     gen = Genetico()
     try:
