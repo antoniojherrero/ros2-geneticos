@@ -82,7 +82,7 @@ class Genetico(Node):
         mutated_chromosome = []
         for gene in chromosome:
             if random.random() < mutation_rate:
-                mutated_gene = random.uniform(0.0, 10.0)  # Generar n\u00famero aleatorio en el rango [0.0, 10.0]
+                mutated_gene = random.uniform(0.0, 10.0)  # Generar numero aleatorio en el rango [0.0, 10.0]
             else:
                 mutated_gene = gene
             mutated_chromosome.append(mutated_gene)
@@ -125,12 +125,12 @@ class Genetico(Node):
                 f'Kp={best_gen[0][0]:.4f}, Ki={best_gen[0][1]:.4f}, Kd={best_gen[0][2]:.4f}'
             )
 
-            # Selecci\u00f3n de padres mediante torneo de longitud T
+            # Seleccion de padres mediante torneo de longitud T
             parents = []
-            T = 5  # Se seleccionan 8 cromosomas de manera aleatoria para el torneo. Nos quedaremos con el de menor funci\u00f3n de fitness
+            T = 5  # Se seleccionan 5 cromosomas de manera aleatoria para el torneo. Nos quedaremos con el de menor funcion de fitness
             parents = self.selection_tournament(population_size, evaluated_population, T)
 
-            # Cruzamiento y mutaci\u00f3n para generar descendencia
+            # Cruzamiento y mutacion para generar descendencia
             offspring = []
             for i in range(0, population_size, 2):
                 parent1 = parents[i]
@@ -141,10 +141,10 @@ class Genetico(Node):
                 mutated_child2 = self.mutate(child2, mutation_rate)
                 offspring.extend([mutated_child1, mutated_child2])
 
-            # Reemplazar la poblaci\u00f3n anterior con la descendencia
+            # Reemplazar la poblacion anterior con la descendencia
             population = offspring
 
-        # Devolver el mejor cromosoma de la \u00faltima generaci\u00f3n
+        # Devolver el mejor cromosoma de la ultima generacion
         best_chromosome = min(evaluated_population, key=lambda x: x[1])
         return best_chromosome
 
