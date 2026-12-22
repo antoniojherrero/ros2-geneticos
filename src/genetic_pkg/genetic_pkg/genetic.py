@@ -47,7 +47,7 @@ class Genetico(Node):
         Ess = abs(response.ess)
         Ts = abs(response.ts)
 
-        Fitness = (
+        Fitness = (1/5)*(
             self.w[0] * Ts +
             self.w[1] * d +
             self.w[2] * overshoot +
@@ -127,7 +127,7 @@ class Genetico(Node):
 
             # Selecci\u00f3n de padres mediante torneo de longitud T
             parents = []
-            T = 8  # Se seleccionan 8 cromosomas de manera aleatoria para el torneo. Nos quedaremos con el de menor funci\u00f3n de fitness
+            T = 5  # Se seleccionan 8 cromosomas de manera aleatoria para el torneo. Nos quedaremos con el de menor funci\u00f3n de fitness
             parents = self.selection_tournament(population_size, evaluated_population, T)
 
             # Cruzamiento y mutaci\u00f3n para generar descendencia
@@ -193,11 +193,11 @@ class dibujacontrol:
 def main(args=None):
     rclpy.init(args=args)
 
-    population_size = 100
+    population_size = 200
     chromosome_length = 3
     generations = 200
-    mutation_rate = 0.1
-    crossover_rate = 0.6
+    mutation_rate = 0.2
+    crossover_rate = 0.7
 
     gen = Genetico()
     try:
