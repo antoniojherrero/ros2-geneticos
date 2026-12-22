@@ -6,7 +6,7 @@ import rclpy
 from rclpy.node import Node
 from msgs_control.srv import SimPID
 
-# Importamos Controller y Performance de sim_pkg para poder dibujar el resultado final igual que en el notebook
+# Importamos Controller y Performance de sim_pkg para poder dibujar el resultado final
 from sim_pkg.utils.Controller import Controller
 from sim_pkg.utils.Performance import Performance
 
@@ -28,7 +28,7 @@ class Genetico(Node):
 
         # Fitness
         self.Fitness = 0
-        self.w = (30., .6, 200., 15.)  # weight of ts, d, overshoot, ess
+        self.w = (25., .6, 200., 15.)  # weight of ts, d, overshoot, ess
 
     def llamada_control(self, Gen_Kp, Gen_Ki, Gen_Kd):
         # Preparar peticion al servicio /serv/sim_pid
@@ -65,7 +65,7 @@ class Genetico(Node):
     def generate_random_chromosome(self, length):
         chromosome = []
         for _ in range(length):
-            gene = random.uniform(0.0, 10.0)  # Generar n\u00famero aleatorio en el rango [0.0, 10.0]
+            gene = random.uniform(0.0, 10.0)  # Generar numero aleatorio en el rango [0.0, 10.0]
             chromosome.append(gene)
         return chromosome
 
