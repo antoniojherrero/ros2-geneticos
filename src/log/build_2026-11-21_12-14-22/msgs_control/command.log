@@ -1,2 +1,0 @@
-Invoking command in '/home/n4tion/Descargas/ros2-geneticos/build/msgs_control': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/n4tion/Descargas/ros2-geneticos/src/msgs_control -DCMAKE_INSTALL_PREFIX=/home/n4tion/Descargas/ros2-geneticos/install/msgs_control
-Invoked command in '/home/n4tion/Descargas/ros2-geneticos/build/msgs_control' returned '1': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/n4tion/Descargas/ros2-geneticos/src/msgs_control -DCMAKE_INSTALL_PREFIX=/home/n4tion/Descargas/ros2-geneticos/install/msgs_control
