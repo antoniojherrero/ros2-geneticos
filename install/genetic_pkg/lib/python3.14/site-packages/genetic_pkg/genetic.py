@@ -6,7 +6,7 @@ import rclpy
 from rclpy.node import Node
 from msgs_control.srv import SimPID
 
-# Importamos Controller y Performance de sim_pkg para poder dibujar el resultado final igual que en el notebook
+# Importamos Controller y Performance de sim_pkg para poder dibujar el resultado final
 from sim_pkg.utils.Controller import Controller
 from sim_pkg.utils.Performance import Performance
 
@@ -28,7 +28,7 @@ class Genetico(Node):
 
         # Fitness
         self.Fitness = 0
-        self.w = (30., .6, 200., 15.)  # weight of ts, d, overshoot, ess
+        self.w = (25., .6, 200., 15.)  # weight of ts, d, overshoot, ess
 
     def llamada_control(self, Gen_Kp, Gen_Ki, Gen_Kd):
         # Preparar peticion al servicio /serv/sim_pid
@@ -65,7 +65,7 @@ class Genetico(Node):
     def generate_random_chromosome(self, length):
         chromosome = []
         for _ in range(length):
-            gene = random.uniform(0.0, 10.0)  # Generar n\u00famero aleatorio en el rango [0.0, 10.0]
+            gene = random.uniform(0.0, 10.0)  # Generar numero aleatorio en el rango [0.0, 10.0]
             chromosome.append(gene)
         return chromosome
 
@@ -82,7 +82,7 @@ class Genetico(Node):
         mutated_chromosome = []
         for gene in chromosome:
             if random.random() < mutation_rate:
-                mutated_gene = random.uniform(0.0, 10.0)  # Generar n\u00famero aleatorio en el rango [0.0, 10.0]
+                mutated_gene = random.uniform(0.0, 10.0)  # Generar numero aleatorio en el rango [0.0, 10.0]
             else:
                 mutated_gene = gene
             mutated_chromosome.append(mutated_gene)
@@ -125,12 +125,12 @@ class Genetico(Node):
                 f'Kp={best_gen[0][0]:.4f}, Ki={best_gen[0][1]:.4f}, Kd={best_gen[0][2]:.4f}'
             )
 
-            # Selecci\u00f3n de padres mediante torneo de longitud T
+            # Seleccion de padres mediante torneo de longitud T
             parents = []
-            T = 5  # Se seleccionan 8 cromosomas de manera aleatoria para el torneo. Nos quedaremos con el de menor funci\u00f3n de fitness
+            T = 5  # Se seleccionan 5 cromosomas de manera aleatoria para el torneo. Nos quedaremos con el de menor funcion de fitness
             parents = self.selection_tournament(population_size, evaluated_population, T)
 
-            # Cruzamiento y mutaci\u00f3n para generar descendencia
+            # Cruzamiento y mutacion para generar descendencia
             offspring = []
             for i in range(0, population_size, 2):
                 parent1 = parents[i]
@@ -141,10 +141,11 @@ class Genetico(Node):
                 mutated_child2 = self.mutate(child2, mutation_rate)
                 offspring.extend([mutated_child1, mutated_child2])
 
-            # Reemplazar la poblaci\u00f3n anterior con la descendencia
+            offspring[0] = list(best_gen[0])
+            # Reemplazar la poblacion anterior con la descendencia
             population = offspring
 
-        # Devolver el mejor cromosoma de la \u00faltima generaci\u00f3n
+        # Devolver el mejor cromosoma de la ultima generacion
         best_chromosome = min(evaluated_population, key=lambda x: x[1])
         return best_chromosome
 

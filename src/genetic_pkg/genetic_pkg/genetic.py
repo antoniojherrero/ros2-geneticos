@@ -141,6 +141,7 @@ class Genetico(Node):
                 mutated_child2 = self.mutate(child2, mutation_rate)
                 offspring.extend([mutated_child1, mutated_child2])
 
+            offspring[0] = list(best_gen[0])
             # Reemplazar la poblacion anterior con la descendencia
             population = offspring
 
